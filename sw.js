@@ -1,4 +1,5 @@
 self.addEventListener("install", (e) => {
+    skipWaiting(); // Activate worker immediately
   e.waitUntil(
     caches.open("static").then((cache) => {
       // List every file your app needs to work
