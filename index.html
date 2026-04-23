@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Note Taker</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:;base64,iVBORw0KGgo=">
+</head>
+
+<body>
+
+<!-- SIDEBAR --> 
+ <aside class="sidebar">
+    <h2>SmartNotes </h2> 
+     <button onclick="showNotes('all')">All Notes</button>
+      <button onclick="showNotes('personal')">Personal</button> 
+      <button onclick="showNotes('school')">School</button> 
+      <button onclick="showNotes('work')">Work</button> 
+    </aside>
+     <!-- MAIN CONTENT -->
+     <div class="main"></div>
+
+<header>
+    <h1>📝 SmartNotes 🌺</h1>
+    <!-- Search Input -->
+     <div class="search-group" style="margin-bottom: 20px;">
+        <input type="text" id="searchInput" placeholder="Search notes..." style="background-color: lightcyan;">
+    </div>
+
+    <!-- Toolbar -->
+    <div class="toolbar" style="margin-bottom:10px;">
+        <select id="fontSelect">
+            <option value="Arial">Arial</option>
+            <option value="Georgia">Georgia</option>
+            <option value="Italic">Italic</option>
+            <option value="Times New Roman">Times New Roman</option>
+        </select>
+
+    <button onclick="toggleDarkMode()">Dark Mode</button>
+
+        <input type="color" id="colorPicker">
+
+        <select id="pageSelect">
+            <option value="personal">Personal</option>
+            <option value="school">School</option>
+            <option value="work">Work</option>
+        </select>
+    </div>
+
+    <div class="input-group">
+        <input type="text" id="noteInput" placeholder="Write a note..." style="background-color: aqua;" >
+        <button id="saveBtn" style="background-color: aquamarine;">Save Note</button>
+    </div>
+</header>
+<main>
+<ul id="noteList"></ul>
+</main>
+
+<script src="script.js"></script>
+<footer>
+    <p>&copy; 2026 RugendoSmartNotes. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
